@@ -1,0 +1,140 @@
+#container-fluid{
+    background-color:cornflowerblue;
+  max-width: 100%;
+    margin: 0px auto;
+}
+.image{
+    display: flex;
+    justify-content:center; 
+    gap: 20px;
+}
+ .manubar{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    width: 100%;
+    text-align: center;
+    margin: 10px;
+   font-size: 15px; 
+} 
+
+.Home{
+    width: 71px;
+    border: 2px solid white; 
+}
+.Academics{
+    width: 105px;
+    border: 2px solid white;
+}
+.Admission{
+    width: 106px;
+    border: 2px solid white;
+}
+.Administration{
+    width: 134px;
+    border: 2px solid white;
+}
+.Facilities{
+    width: 90px;
+    border: 2px solid white;
+}
+.IQAC{
+    width: 67px;
+    border: 2px solid white;
+}
+.Alumni{
+    width: 77px;
+    border: 2px solid white;
+}
+.Student-Zone{
+    width: 120px;
+    border: 2px solid white;
+}
+.Gallery{
+    width: 80px;
+    border: 2px solid white;
+}
+.Contact-Us{
+    width: 110px;
+    border: 2px solid white;
+} 
+option:hover{
+    color:black;
+    border: 2px solid white;
+}
+h1{
+    margin: auto;
+   padding: 15px;
+    opacity: 0.4; 
+}
+h1:active{
+    color: red;
+}
+.heading{
+    color: cornflowerblue;
+    background-color: yellow;
+    height: 50px;
+    width: 100%;
+    margin: 0px;
+    padding: 0px;
+}
+h2:hover{
+    color: rgb(10, 232, 43);
+}
+h2{
+    margin: 10px;
+    padding: 8px;
+    text-align: center;
+}
+table{
+   height: 495px;  
+   text-align: center;
+   gap: 0px;
+   overflow: auto;
+}
+th{
+    color: cornflowerblue;
+    font-size: 40px;
+    font-family: 'Bree serif',serif;
+}
+td a{
+    text-decoration: none;
+}
+td{
+    padding: 5px;
+}
+.container a{
+      text-decoration: none;
+}
+#container{
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    background-color: black;
+    opacity: 0.8;
+}
+.hrpg{
+    text-decoration: none;
+    margin: 30px;
+    color: white;
+    align-items: center;
+
+}
+.copyright{
+    color: white;
+    text-align: center;
+}
+.container-1{
+    text-align: center;
+    color: red;
+    margin: 5px;
+    padding: 5px;
+    font-size: 30px;
+}
+#Time{
+    font-weight: bold;
+}
+
+
+
